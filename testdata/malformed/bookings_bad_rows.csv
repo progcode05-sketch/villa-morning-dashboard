@@ -1,0 +1,6 @@
+booking_id,source,villa,guest,check_in,check_out,total_eur,status,guest_note
+OK-001,Airbnb,A,T. Test,2027-02-01,2027-02-03,100,confirmed,
+BAD-01,Airbnb,D,T. Test,2027-02-01,2027-02-03,100,confirmed,
+BAD-02,Airbnb,A,T. Test,2027-02-30,2027-03-03,100,confirmed,
+BAD-03,Airbnb,A,T. Test,2027-02-05,2027-02-05,100,confirmed,
+BAD-04,Airbnb,A,T. Test,2027-02-05,2027-02-07,12.345,confirmed,
